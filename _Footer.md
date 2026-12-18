@@ -1,0 +1,1 @@
+Generated from [toc.yml](https://github.com/schroeder247/community-netbrain/blob/main/toc.yml) and [docs/start](https://github.com/schroeder247/community-netbrain/tree/main/docs/start) by tools/build-wiki.py. Edits made here are replaced on the next push to main.
